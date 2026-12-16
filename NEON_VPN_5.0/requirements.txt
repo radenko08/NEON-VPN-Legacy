@@ -1,0 +1,7 @@
+customtkinter
+requests
+flask
+mysql-connector-python
+werkzeug
+cryptography
+scikit-learn
