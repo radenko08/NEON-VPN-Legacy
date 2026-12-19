@@ -1,5 +1,11 @@
 # NEON VPN Legacy
 
+## Latest version: NEON 6.0
+
+[**NEON 6.0 — custom encrypted TCP proxy**](NEON_VPN_6.0/) replaces the simulated VPN and Flask authentication with a self-written TCP/TLS protocol and real SOCKS5 traffic forwarding. [Setup instructions](NEON_VPN_6.0/README_RU.md) · [Protocol](NEON_VPN_6.0/PROTOCOL_RU.md) · [Source code](NEON_VPN_6.0/).
+
+The original legacy version is documented below.
+
 A cyberpunk-inspired Python desktop application demonstrating VPN-style connection controls and client-server authentication.
 
 ## Features
