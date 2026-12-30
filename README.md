@@ -1,6 +1,10 @@
 # NEON VPN Legacy
 
-## Latest version: NEON 6.0
+## Latest version: NEON 7.0
+
+[**NEON 7.0 — Monitoring & Security Update**](NEON_VPN_7.0/) adds a real-time traffic graph, local ML diagnostics, login rate limiting, MySQL settings and history, automatic reconnect, and a server-enforced administrator panel. [Setup instructions](NEON_VPN_7.0/README_RU.md) · [Protocol](NEON_VPN_7.0/PROTOCOL_RU.md) · [Source code](NEON_VPN_7.0/).
+
+## Previous version: NEON 6.0
 
 [**NEON 6.0 — custom encrypted TCP proxy**](NEON_VPN_6.0/) replaces the simulated VPN and Flask authentication with a self-written TCP/TLS protocol and real SOCKS5 traffic forwarding. [Setup instructions](NEON_VPN_6.0/README_RU.md) · [Protocol](NEON_VPN_6.0/PROTOCOL_RU.md) · [Source code](NEON_VPN_6.0/).
 
